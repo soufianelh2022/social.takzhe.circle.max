@@ -3,7 +3,7 @@
   "app_id": "social.takzhe.circle.max",
   "revision": 2,
   "ads_enabled": true,
-  "test_mode": true,
+  "test_mode": false,
   "refresh_seconds": 300,
   "entry_window_seconds": 8,
   "retry_seconds": 60,
