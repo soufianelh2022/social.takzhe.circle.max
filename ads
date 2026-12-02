@@ -2,7 +2,7 @@
   "schema_version": 1,
   "app_id": "social.takzhe.circle.max",
   "revision": 2,
-  "ads_enabled": false,
+  "ads_enabled": true,
   "test_mode": true,
   "refresh_seconds": 300,
   "entry_window_seconds": 8,
@@ -10,7 +10,7 @@
   "cache_minutes": 55,
   "banner": {
     "enabled": true,
-    "unit_id": "demo-banner-yandex",
+    "unit_id": "R-M-20532798-1",
     "screens": [
       "contacts",
       "calls",
@@ -20,12 +20,12 @@
   },
   "native": {
     "enabled": true,
-    "unit_id": "demo-native-app-yandex",
+    "unit_id": "R-M-20532798-2",
     "home_after_row": 3
   },
   "interstitial": {
     "enabled": true,
-    "unit_id": "demo-interstitial-yandex",
+    "unit_id": "R-M-20532798-3",
     "after_quiz": true,
     "on_navigation": true,
     "navigation_events": 1,
@@ -35,7 +35,7 @@
   },
   "app_open": {
     "enabled": true,
-    "unit_id": "demo-appopenad-yandex",
+    "unit_id": "R-M-20532798-5",
     "after_onboarding": true,
     "on_cold_start": true,
     "on_resume": true,
@@ -46,7 +46,7 @@
   },
   "rewarded": {
     "enabled": true,
-    "unit_id": "demo-rewarded-yandex",
+    "unit_id": "R-M-20532798-4",
     "screens": [
       "calls",
       "settings"
